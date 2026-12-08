@@ -27,9 +27,13 @@
 - 逐点绘制观测曲线，再揭示预测区间，保留原图的数据口径和图例。
 - 用同一条时间轴支持离线 HTML 预览、章节跳转以及按需导出 MP4。
 
+### 默认制作方式
+
+先查原论文、架构图及一手工程资料，核对模块与箭头，再定脚本和分镜。成片统一使用苹方，右上角和底部保留留白。嵌套模块按语义在虚线分组或加粗外框之间选择。[查看视频设计范式](references/video-design-pattern.md)
+
 ### 制作示例 · MiniMax-M4 技术报告图 2
 
-在这条 34 秒的演示中，底座先组装并归位，领域专家随分支逐个出现，信号点沿路径汇入多教师蒸馏模块。主流程随后向左让位，右侧逐点绘出已经观测到的结果，再揭示预测虚线和阴影。
+在这条早期 34 秒演示中，底座先组装并归位，领域专家随分支逐个出现，信号点沿路径汇入多教师蒸馏模块。主流程随后向左让位，右侧逐点绘出已经观测到的结果，再揭示预测虚线和阴影。
 
 ![MiniMax-M4 动效：专家分支展开并汇入 MOPD](assets/showcase-module-animation.gif)
 
@@ -48,6 +52,7 @@
 | 文件 | 内容 |
 |---|---|
 | [SKILL.md](SKILL.md) | 核心流程、动效选择与验收 |
+| [视频设计范式](references/video-design-pattern.md) | 苹方、留白、嵌套线框与镜头顺序 |
 | [模块动画参考](references/modular-figure-animation.md) | 重绘方法、时间轴与分镜示例 |
 | [短片动效参考](references/motion-reference.md) | 图形重排、矩阵揭示与转场节奏 |
 | [SVG 时间轴](assets/svg-module-timeline.js) | 路径描边、箭头、信号点与入场辅助代码 |
@@ -71,9 +76,13 @@
 - Draw observed data point by point, then reveal projected ranges while preserving the source legend and data definitions.
 - Use one timeline for offline HTML playback, chapter navigation, and optional MP4 export.
 
+### Default production approach
+
+Start with primary papers, architecture figures, and first-party technical sources. Verify modules and connections before storyboarding. Use PingFang throughout the video and keep the bottom edge and upper-right corner clear. Use a dashed grouping boundary or a heavier outer outline for nested modules, depending on the relationship. [See the video design pattern](references/video-design-pattern.md).
+
 ### Example · MiniMax-M4 technical report, Figure 2
 
-In the 34-second demo, the foundation assembles and moves into place. Domain experts appear along their branches, and signals converge on the multi-teacher distillation module. The workflow shifts left to make room for the observed results, followed by a dashed projection and shaded range.
+In this early 34-second demo, the foundation assembles and moves into place. Domain experts appear along their branches, and signals converge on the multi-teacher distillation module. The workflow shifts left to make room for the observed results, followed by a dashed projection and shaded range.
 
 ![MiniMax-M4 animation: expert branches expand and converge on MOPD](assets/showcase-module-animation.gif)
 
@@ -92,6 +101,7 @@ Import the entire repository as a Skill in a client that supports `SKILL.md`, ke
 | File | Purpose |
 |---|---|
 | [SKILL.md](SKILL.md) | Core workflow, motion choices, and quality checks |
+| [Video design pattern](references/video-design-pattern.md) | PingFang, whitespace, nested outlines, and scene sequence |
 | [Modular figure animation](references/modular-figure-animation.md) | Redrawing workflow, timeline, and storyboard example |
 | [Motion reference](references/motion-reference.md) | Layout changes, matrix reveals, and transition timing |
 | [SVG timeline](assets/svg-module-timeline.js) | Helpers for strokes, arrowheads, moving signals, and reveals |

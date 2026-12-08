@@ -1,9 +1,16 @@
 ---
 name: animate-academic-explainers
-description: "Design and reproduce the motion style of white-background academic and technical explainer shorts. Use when turning a research diagram, paper, or technical mechanism into a motion storyboard or animation, or when asked for the Transformer reference video's style. Use for requests to 拆图, redraw a static diagram into independently animated SVG modules, or animate a flowchart or benchmark figure. Specialize in progressive branching and convergence, diagram reflow, signal propagation, matrix assembly, reframing, and caption highlights."
+description: "Research a technical concept, paper, or architecture before producing a white-background explainer storyboard or video. Use for concept research, paper and figure explainers, technical diagrams, product workflows, and 拆图 into editable SVG modules. Use PingFang typography and a clean video frame, with progressive branching, convergence, signal propagation, diagram reflow, and evidence reveals."
 ---
 
 # 论文讲解短片动效
+
+## 开工先完成调研
+
+1. 明确视频讲的是哪一个概念、哪种实现，以及观众看完需要理解的问题。检索概念原名、早期出处和代表性架构。优先读直接相关的原论文或正式会议版本。技术报告、作者工程文章、官方架构文档和项目仓库可补证具体实现。用户只给概念名或截图时，先追溯出处。
+2. 打开最相关的原文，读方法、架构图及图注和相关实验。用独立来源交叉核对易混定义、时间线及有争议的说法。分别记录可追溯的早期实践、明确使用术语的出处和后续工程实现。只在一手证据足以支持时写「首次提出」。
+3. 确定一张主图或一条核心关系。记录图号或章节、每个关键模块的职责、输入输出、箭头方向、反馈回路和适用条件。验证数据口径与实验条件，区分实测、推断和示意案例。无适用原图时，依据多个已核实的模块自行绘制，并标明「综合示意」。
+4. 在写脚本、画分镜前，留下精简的调研记录。每个关键结论都有相应来源和可回查位置，记录作者或机构、年份、DOI 或链接以及图号或章节。列出尚未证实的关系、需要简化的细节和选用的机制。引用随交付提供，按 [视频设计范式](references/video-design-pattern.md) 放置在合适的位置。
 
 ## 先定义画面要证明什么
 
@@ -30,19 +37,19 @@ description: "Design and reproduce the motion style of white-background academic
 | 局部向量扩成全局矩阵 | 移除辅助标记。让逐行权重平移到同一水平线上并过渡为格子，再揭开其余行 | 保持数值对应和最显眼的权重，行列标签落位后留出读图时间 |
 | 单图扩成多个并行视角 | 将首张图缩到小多图的首格，再按阅读顺序补入其余图。用括线或共同标签收束 | 首张图的位置、色值与图案衔接，图间比例一致 |
 | 重复堆叠、屏蔽、聚焦 | 用错位轮廓表示重复，用灰三角表示被屏蔽区，用局部描边强调结构 | 原图保持参照。灰遮罩盖住被屏蔽的具体单元格 |
-| 主图需要让位给图解 | 将主图作为完整组缩小并上移。移动结束前后在下方淡入细节层 | 标题、字幕锚点和上方主图同时可读 |
+| 主图需要让位给图解 | 将主图作为完整组缩小并上移。移动结束前后在下方淡入细节层 | 标题和上方主图同时可读，必要说明随相关对象出现 |
 | 同一结构的两种执行节奏 | 上下对照。并行面板同时点亮同一批通道，串行面板逐词入场并逐次连线 | 两个面板使用相同布局、对象编码和动作幅度 |
 
 ## 定住版式和颜色
 
-- 竖屏短视频采用 9:16。画面首帧放可读的标题与主图。上部居中放章节标题，中部放矢量图，下部放短语字幕。原片中标题约在画高 16%，字幕约在 74%。制作时按发布平台的界面遮挡和文案长度调整安全区。
-- 使用近白底、黑色衬线中文或英文标题、细深色描边、轻微圆角和低饱和填色。以宋体类字体或匹配的 serif 字形保持学术插图感。主图标签比标题和字幕小。按对象角色设定固定色值，例如暖粉给词块，淡绿给 Query，淡紫给 Key，淡蓝给 Value，浅橙给权重，深砖红给强调词、重点连线和结论数字。
-- 字幕按短语切换。活动词以砖红强调，已读词回黑，整行位置保持稳定。图形的关键动作跟随能说明它的词句。已有旁白时对齐音轨或字幕时码，只有静音素材时按画面可见的字幕拍点制作。
-- 用透明度交接章节。共享主图、词块或矩阵时让它们直接延续到新镜头。内容完全切换时先淡出旧主体，再分组入场。让运动在目标位置平稳落定。把清晰的阅读停顿留给机制和结论。
+- 按 [视频设计范式](references/video-design-pattern.md) 设计近白底的首帧、主图、线框、留白和出场顺序。上部放主题，主要空间留给架构图。仅在章节切换承担解释作用时使用短章节导航。
+- 视频内所有文字统一用苹方 `PingFang SC`，包括中文、英文、数字、标题、图注、图例和字幕。用字重、大小和对比建立层级。输出前确认实际渲染字体。
+- 底部与右上角默认留白。移除常驻页脚、时码、进度条及角落标签。确有必要的字幕、图例或数值贴近所解释的对象，播放器控制留在画布外。
+- 遇到双层线框，优先用细虚线表示分组范围，或用加粗外框表示明确的系统边界。内层保持细实线，或用浅底表示模块。每组选择一种主强调，保持流程连线与边界的线型可区分。
 
 ## 落地并检查
 
 1. 优先将节点、格子、箭头、文字和图表实现为可编辑的 SVG 组。布局变化以元素坐标实现。连线的起终点应跟随元素锚点。路径用实际弧长控制描边和箭头，折线或波形按真实顺序展开。
 2. 使用项目已有的时间轴工具。HTML 或 GSAP 实现可把文字标色、组变换、路径绘制和数据格揭示写成统一的绝对时刻或命名标记。需要离线回放或导出时，让预览与渲染共用可重置、可跳转的时间轴。
 3. 按任务范围交付分镜、动效规格或动画。每个场景标明主动作、稳定锚点和最终读图状态。动画导出时检查首帧、过渡中点、落点和停留帧。回看箭头方向、计数与路径、对象身份、矩阵行列、标签遮挡和字幕强调。
-4. 用静音读一遍关键镜头。如果终态读得懂但运动中说不清来源或因果，修正移动、揭示或保持的对象，再调整速度。
+4. 检查首帧、结构完成帧、结尾和转场帧的字体、底部及右上角。确认分组边界、真实依赖线和重点状态各自可辨。用静音读一遍关键镜头。如果终态读得懂但运动中说不清来源或因果，修正移动、揭示或保持的对象，再调整速度。
