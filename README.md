@@ -31,6 +31,12 @@
 
 在这条 34 秒的演示中，底座先组装并归位，领域专家随分支逐个出现，信号点沿路径汇入多教师蒸馏模块。主流程随后向左让位，右侧逐点绘出已经观测到的结果，再揭示预测虚线和阴影。
 
+![MiniMax-M4 动效：专家分支展开并汇入 MOPD](assets/showcase-module-animation.gif)
+
+| 00:12 · 分支展开 | 00:17 · 专家汇聚 | 00:32 · 结果曲线 |
+| --- | --- | --- |
+| ![分支展开](assets/showcase-01-branch-expansion.png) | ![专家汇聚](assets/showcase-02-expert-convergence.png) | ![结果曲线](assets/showcase-03-scaling-results.png) |
+
 ### 使用方式
 
 将整个仓库目录作为一个 Skill 导入支持 `SKILL.md` 的客户端，保留子目录结构。使用时，附上论文原图、截图、文章 PDF 或产品材料。
@@ -68,6 +74,12 @@
 ### Example · MiniMax-M4 technical report, Figure 2
 
 In the 34-second demo, the foundation assembles and moves into place. Domain experts appear along their branches, and signals converge on the multi-teacher distillation module. The workflow shifts left to make room for the observed results, followed by a dashed projection and shaded range.
+
+![MiniMax-M4 animation: expert branches expand and converge on MOPD](assets/showcase-module-animation.gif)
+
+| 00:12 · Branch expansion | 00:17 · Expert convergence | 00:32 · Scaling results |
+| --- | --- | --- |
+| ![Branch expansion](assets/showcase-01-branch-expansion.png) | ![Expert convergence](assets/showcase-02-expert-convergence.png) | ![Scaling results](assets/showcase-03-scaling-results.png) |
 
 ### How to use it
 
