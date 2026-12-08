@@ -1,0 +1,56 @@
+/* Fixed sRGB tokens for explainer frames. Load one preset per video. */
+
+[data-video-palette="aqua-splash"] {
+  --video-bg: #FFFFFF;
+  --video-neutral: #EEF0F2;
+  --video-ink: #20262A;
+  --video-line: #8B949B;
+  --video-base: #E9F7F7;
+  --video-main: #85CED1;
+  --video-accent: #E97838;
+}
+
+[data-video-palette="terminal-green"] {
+  --video-bg: #FAFAF8;
+  --video-neutral: #EEF0EB;
+  --video-ink: #1C211E;
+  --video-line: #828A83;
+  --video-base: #EBF8DF;
+  --video-main: #55E330;
+  --video-accent: #55E330;
+}
+
+[data-video-palette="signal-blocks"] {
+  --video-bg: #FFFFFF;
+  --video-neutral: #F0F0F0;
+  --video-ink: #222428;
+  --video-line: #8F969B;
+  --video-base: #EAF6FD;
+  --video-main: #3EAEF1;
+  --video-accent: #FF7729;
+  --video-alt: #FFE525;
+  --video-extra: #DDF774;
+}
+
+[data-video-palette="soft-pastel"] {
+  --video-bg: #F7F4EA;
+  --video-neutral: #DED9E2;
+  --video-ink: #252733;
+  --video-line: #7C8192;
+  --video-base: #EDEAF5;
+  --video-main: #80A1D4;
+  --video-accent: #75C9C8;
+  --video-alt: #C0B9DD;
+}
+
+[data-video-palette="graphic-duos"] {
+  --video-bg: #FFFFFF;
+  --video-neutral: #F0F0F0;
+  --video-ink: #202428;
+  --video-line: #858B93;
+  --video-base: #EDF2FD;
+  --video-main: #557BE4;
+  --video-accent: #FF5B16;
+  --video-alt: #DDF779;
+  --video-extra: #08C970;
+}
