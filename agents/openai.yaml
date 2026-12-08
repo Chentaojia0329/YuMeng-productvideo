@@ -1,0 +1,13 @@
+interface:
+  display_name: 论文讲解短片动效
+  short_description: 将论文架构图与技术流程图拆成 SVG 模块，制作分支、汇聚和图表揭示动效
+  default_prompt: 用 $animate-academic-explainers 把这张论文插图按模块重绘成 SVG，依照箭头关系逐步展开，为讲解输出可播放动画。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
