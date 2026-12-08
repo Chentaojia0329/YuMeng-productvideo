@@ -29,7 +29,7 @@
 
 ### 默认制作方式
 
-先查原论文、架构图及一手工程资料，核对模块与箭头，再定脚本和分镜。成片统一使用苹方，右上角和底部保留留白。嵌套模块按语义在虚线分组或加粗外框之间选择。[查看视频设计范式](references/video-design-pattern.md)
+先查原论文、架构图及一手工程资料，核对模块与箭头，再定脚本和分镜。成片统一使用苹方，右上角和底部保留留白。嵌套模块按语义在虚线分组或加粗外框之间选择。[查看视频设计范式](references/video-design-pattern.md) · [五套配色提示词与固定色标](references/video-color-palettes.md)
 
 ### 制作示例 · MiniMax-M4 技术报告图 2
 
@@ -78,7 +78,7 @@
 
 ### Default production approach
 
-Start with primary papers, architecture figures, and first-party technical sources. Verify modules and connections before storyboarding. Use PingFang throughout the video and keep the bottom edge and upper-right corner clear. Use a dashed grouping boundary or a heavier outer outline for nested modules, depending on the relationship. [See the video design pattern](references/video-design-pattern.md).
+Start with primary papers, architecture figures, and first-party technical sources. Verify modules and connections before storyboarding. Use PingFang throughout the video and keep the bottom edge and upper-right corner clear. Use a dashed grouping boundary or a heavier outer outline for nested modules, depending on the relationship. [See the video design pattern](references/video-design-pattern.md) · [Five color presets and fixed swatches](references/video-color-palettes.md).
 
 ### Example · MiniMax-M4 technical report, Figure 2
 

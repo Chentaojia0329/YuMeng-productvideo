@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">白底技术讲解视频固定色标</title>
+  <desc id="desc">五套配色依次是 Aqua Splash、黑白终端绿、蓝黄橙、米白浅薰衣草与蓝青、果绿与钴蓝橙。</desc>
+  <rect width="1200" height="620" rx="18" fill="#FAFAF9"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#202428">
+    <text x="34" y="49" font-size="24" font-weight="600">视频配色 · 固定 sRGB 色标</text>
+    <g aria-label="01 · Aqua Splash / 灰白橙">
+      <text x="34" y="96" font-size="17" font-weight="600">01 · Aqua Splash / 灰白橙</text>
+      <text x="34" y="120" font-size="13" fill="#596168">2027 Pantone</text>
+      <rect x="276" y="73" width="88" height="41" rx="5" fill="#FFFFFF" stroke="#D1D5D7"/>
+      <text x="276" y="133" font-size="13">画布</text>
+      <text x="276" y="151" font-size="12">#FFFFFF</text>
+      <rect x="377" y="73" width="88" height="41" rx="5" fill="#EEF0F2" stroke="#D1D5D7"/>
+      <text x="377" y="133" font-size="13">灰底</text>
+      <text x="377" y="151" font-size="12">#EEF0F2</text>
+      <rect x="478" y="73" width="88" height="41" rx="5" fill="#20262A" stroke="#D1D5D7"/>
+      <text x="478" y="133" font-size="13">正文</text>
+      <text x="478" y="151" font-size="12">#20262A</text>
+      <rect x="579" y="73" width="88" height="41" rx="5" fill="#8B949B" stroke="#D1D5D7"/>
+      <text x="579" y="133" font-size="13">轮廓</text>
+      <text x="579" y="151" font-size="12">#8B949B</text>
+      <rect x="680" y="73" width="88" height="41" rx="5" fill="#E9F7F7" stroke="#D1D5D7"/>
+      <text x="680" y="133" font-size="13">浅填</text>
+      <text x="680" y="151" font-size="12">#E9F7F7</text>
+      <rect x="781" y="73" width="88" height="41" rx="5" fill="#85CED1" stroke="#D1D5D7"/>
+      <text x="781" y="133" font-size="13">主色</text>
+      <text x="781" y="151" font-size="12">#85CED1</text>
+      <rect x="882" y="73" width="88" height="41" rx="5" fill="#E97838" stroke="#D1D5D7"/>
+      <text x="882" y="133" font-size="13">强调</text>
+      <text x="882" y="151" font-size="12">#E97838</text>
+    </g>
+    <g aria-label="02 · 黑白终端绿">
+      <text x="34" y="202" font-size="17" font-weight="600">02 · 黑白终端绿</text>
+      <text x="34" y="226" font-size="13" fill="#596168">图 2</text>
+      <rect x="276" y="179" width="88" height="41" rx="5" fill="#FAFAF8" stroke="#D1D5D7"/>
+      <text x="276" y="239" font-size="13">画布</text>
+      <text x="276" y="257" font-size="12">#FAFAF8</text>
+      <rect x="377" y="179" width="88" height="41" rx="5" fill="#EEF0EB" stroke="#D1D5D7"/>
+      <text x="377" y="239" font-size="13">灰底</text>
+      <text x="377" y="257" font-size="12">#EEF0EB</text>
+      <rect x="478" y="179" width="88" height="41" rx="5" fill="#1C211E" stroke="#D1D5D7"/>
+      <text x="478" y="239" font-size="13">正文</text>
+      <text x="478" y="257" font-size="12">#1C211E</text>
+      <rect x="579" y="179" width="88" height="41" rx="5" fill="#828A83" stroke="#D1D5D7"/>
+      <text x="579" y="239" font-size="13">轮廓</text>
+      <text x="579" y="257" font-size="12">#828A83</text>
+      <rect x="680" y="179" width="88" height="41" rx="5" fill="#EBF8DF" stroke="#D1D5D7"/>
+      <text x="680" y="239" font-size="13">浅填</text>
+      <text x="680" y="257" font-size="12">#EBF8DF</text>
+      <rect x="781" y="179" width="88" height="41" rx="5" fill="#55E330" stroke="#D1D5D7"/>
+      <text x="781" y="239" font-size="13">主色</text>
+      <text x="781" y="257" font-size="12">#55E330</text>
+      <rect x="882" y="179" width="88" height="41" rx="5" fill="#55E330" stroke="#D1D5D7"/>
+      <text x="882" y="239" font-size="13">强调</text>
+      <text x="882" y="257" font-size="12">#55E330</text>
+    </g>
+    <g aria-label="03 · 天蓝、亮黄、亮橙">
+      <text x="34" y="308" font-size="17" font-weight="600">03 · 天蓝、亮黄、亮橙</text>
+      <text x="34" y="332" font-size="13" fill="#596168">图 3</text>
+      <rect x="276" y="285" width="88" height="41" rx="5" fill="#FFFFFF" stroke="#D1D5D7"/>
+      <text x="276" y="345" font-size="13">画布</text>
+      <text x="276" y="363" font-size="12">#FFFFFF</text>
+      <rect x="377" y="285" width="88" height="41" rx="5" fill="#F0F0F0" stroke="#D1D5D7"/>
+      <text x="377" y="345" font-size="13">灰底</text>
+      <text x="377" y="363" font-size="12">#F0F0F0</text>
+      <rect x="478" y="285" width="88" height="41" rx="5" fill="#222428" stroke="#D1D5D7"/>
+      <text x="478" y="345" font-size="13">正文</text>
+      <text x="478" y="363" font-size="12">#222428</text>
+      <rect x="579" y="285" width="88" height="41" rx="5" fill="#8F969B" stroke="#D1D5D7"/>
+      <text x="579" y="345" font-size="13">轮廓</text>
+      <text x="579" y="363" font-size="12">#8F969B</text>
+      <rect x="680" y="285" width="88" height="41" rx="5" fill="#EAF6FD" stroke="#D1D5D7"/>
+      <text x="680" y="345" font-size="13">浅填</text>
+      <text x="680" y="363" font-size="12">#EAF6FD</text>
+      <rect x="781" y="285" width="88" height="41" rx="5" fill="#3EAEF1" stroke="#D1D5D7"/>
+      <text x="781" y="345" font-size="13">主色</text>
+      <text x="781" y="363" font-size="12">#3EAEF1</text>
+      <rect x="882" y="285" width="88" height="41" rx="5" fill="#FF7729" stroke="#D1D5D7"/>
+      <text x="882" y="345" font-size="13">强调</text>
+      <text x="882" y="363" font-size="12">#FF7729</text>
+      <rect x="983" y="285" width="88" height="41" rx="5" fill="#FFE525" stroke="#D1D5D7"/>
+      <text x="983" y="345" font-size="13">辅助</text>
+      <text x="983" y="363" font-size="12">#FFE525</text>
+      <rect x="1084" y="285" width="88" height="41" rx="5" fill="#DDF774" stroke="#D1D5D7"/>
+      <text x="1084" y="345" font-size="13">备选</text>
+      <text x="1084" y="363" font-size="12">#DDF774</text>
+    </g>
+    <g aria-label="04 · 米白、浅薰衣草、蓝青">
+      <text x="34" y="414" font-size="17" font-weight="600">04 · 米白、浅薰衣草、蓝青</text>
+      <text x="34" y="438" font-size="13" fill="#596168">图 4 / 默认</text>
+      <rect x="276" y="391" width="88" height="41" rx="5" fill="#F7F4EA" stroke="#D1D5D7"/>
+      <text x="276" y="451" font-size="13">画布</text>
+      <text x="276" y="469" font-size="12">#F7F4EA</text>
+      <rect x="377" y="391" width="88" height="41" rx="5" fill="#DED9E2" stroke="#D1D5D7"/>
+      <text x="377" y="451" font-size="13">灰底</text>
+      <text x="377" y="469" font-size="12">#DED9E2</text>
+      <rect x="478" y="391" width="88" height="41" rx="5" fill="#252733" stroke="#D1D5D7"/>
+      <text x="478" y="451" font-size="13">正文</text>
+      <text x="478" y="469" font-size="12">#252733</text>
+      <rect x="579" y="391" width="88" height="41" rx="5" fill="#7C8192" stroke="#D1D5D7"/>
+      <text x="579" y="451" font-size="13">轮廓</text>
+      <text x="579" y="469" font-size="12">#7C8192</text>
+      <rect x="680" y="391" width="88" height="41" rx="5" fill="#EDEAF5" stroke="#D1D5D7"/>
+      <text x="680" y="451" font-size="13">浅填</text>
+      <text x="680" y="469" font-size="12">#EDEAF5</text>
+      <rect x="781" y="391" width="88" height="41" rx="5" fill="#80A1D4" stroke="#D1D5D7"/>
+      <text x="781" y="451" font-size="13">主色</text>
+      <text x="781" y="469" font-size="12">#80A1D4</text>
+      <rect x="882" y="391" width="88" height="41" rx="5" fill="#75C9C8" stroke="#D1D5D7"/>
+      <text x="882" y="451" font-size="13">强调</text>
+      <text x="882" y="469" font-size="12">#75C9C8</text>
+      <rect x="983" y="391" width="88" height="41" rx="5" fill="#C0B9DD" stroke="#D1D5D7"/>
+      <text x="983" y="451" font-size="13">辅助</text>
+      <text x="983" y="469" font-size="12">#C0B9DD</text>
+    </g>
+    <g aria-label="05 · 果绿绿 / 钴蓝橙">
+      <text x="34" y="520" font-size="17" font-weight="600">05 · 果绿绿 / 钴蓝橙</text>
+      <text x="34" y="544" font-size="13" fill="#596168">图 5</text>
+      <rect x="276" y="497" width="88" height="41" rx="5" fill="#FFFFFF" stroke="#D1D5D7"/>
+      <text x="276" y="557" font-size="13">画布</text>
+      <text x="276" y="575" font-size="12">#FFFFFF</text>
+      <rect x="377" y="497" width="88" height="41" rx="5" fill="#F0F0F0" stroke="#D1D5D7"/>
+      <text x="377" y="557" font-size="13">灰底</text>
+      <text x="377" y="575" font-size="12">#F0F0F0</text>
+      <rect x="478" y="497" width="88" height="41" rx="5" fill="#202428" stroke="#D1D5D7"/>
+      <text x="478" y="557" font-size="13">正文</text>
+      <text x="478" y="575" font-size="12">#202428</text>
+      <rect x="579" y="497" width="88" height="41" rx="5" fill="#858B93" stroke="#D1D5D7"/>
+      <text x="579" y="557" font-size="13">轮廓</text>
+      <text x="579" y="575" font-size="12">#858B93</text>
+      <rect x="680" y="497" width="88" height="41" rx="5" fill="#EDF2FD" stroke="#D1D5D7"/>
+      <text x="680" y="557" font-size="13">浅填</text>
+      <text x="680" y="575" font-size="12">#EDF2FD</text>
+      <rect x="781" y="497" width="88" height="41" rx="5" fill="#557BE4" stroke="#D1D5D7"/>
+      <text x="781" y="557" font-size="13">主色</text>
+      <text x="781" y="575" font-size="12">#557BE4</text>
+      <rect x="882" y="497" width="88" height="41" rx="5" fill="#FF5B16" stroke="#D1D5D7"/>
+      <text x="882" y="557" font-size="13">强调</text>
+      <text x="882" y="575" font-size="12">#FF5B16</text>
+      <rect x="983" y="497" width="88" height="41" rx="5" fill="#DDF779" stroke="#D1D5D7"/>
+      <text x="983" y="557" font-size="13">辅助</text>
+      <text x="983" y="575" font-size="12">#DDF779</text>
+      <rect x="1084" y="497" width="88" height="41" rx="5" fill="#08C970" stroke="#D1D5D7"/>
+      <text x="1084" y="557" font-size="13">备选</text>
+      <text x="1084" y="575" font-size="12">#08C970</text>
+    </g>
+  </g>
+</svg>
