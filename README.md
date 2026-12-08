@@ -6,7 +6,18 @@
 >
 > Language is the world’s opening line to us. Visuals are our first glance in return.
 
-[中文](#中文) · [English](#english)
+[中文](#中文) · [English](#english) · [YuMeng-NeubrutalismVideo](#yumeng-neubrutalismvideo)
+
+## YuMeng-NeubrutalismVideo
+
+新野兽派产品短片与行业案例。附可编辑 Remotion 母版、配色与动效规范。  
+Neubrutalist product and case-study videos, with an editable Remotion composition, palette, and motion rules.
+
+[技能说明 / Skill](<YuMeng-NeubrutalismVideo/SKILL.md>) · [图片案例 / Image examples](<YuMeng-NeubrutalismVideo/references/examples.md>)
+
+| 高校 MaaS · 中文 | Campus MaaS · English |
+| --- | --- |
+| <img src="YuMeng-NeubrutalismVideo/assets/campus-maas-zh.jpg" width="240" alt="高校 MaaS 中文三层架构案例"> | <img src="YuMeng-NeubrutalismVideo/assets/campus-maas-en.jpg" width="240" alt="Campus MaaS three-layer architecture in English"> |
 
 ## 中文
 

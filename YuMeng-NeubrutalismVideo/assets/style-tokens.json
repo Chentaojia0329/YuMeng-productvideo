@@ -1,0 +1,19 @@
+{
+  "name": "谐云新野兽派",
+  "version": "1.0",
+  "status": "user-approved-for-reuse",
+  "approved_date": "2026-11-23",
+  "canvas": {"width": 1080, "height": 1920, "fps": 30},
+  "colors": {
+    "paper": "#FFF8E7", "ink": "#161616", "muted": "#383838",
+    "blue": "#3155FF", "lime": "#C4F34B", "yellow": "#FFE04B",
+    "pink": "#FFB6D4", "lightPink": "#FFC4DD", "hotPink": "#FF74AF", "card": "#FFFDF5"
+  },
+  "grid": {"type": "dots", "spacing": 25, "radius": 1.6, "opacity": 0.13},
+  "card": {"cornerRadius": 0, "strokeWidth": 5, "strokeColor": "#161616", "shadowBlur": 0, "shadowOffsetRange": [8, 13]},
+  "typography": {"fontFamily": "PingFang SC, Hiragino Sans GB, sans-serif", "headlineSizeRange": [78, 95], "cardTitleSizeRange": [43, 63], "captionSize": 35, "bodySizeRange": [25, 29]},
+  "motion": {"spring": {"damping": 10, "stiffness": 220, "mass": 0.6}, "transition": "lime diagonal wipe with black edges", "transitionFrames": 16, "animationClock": "Remotion useCurrentFrame"},
+  "footer": {"height": 260, "color": "#3155FF", "topBorder": 6},
+  "referenceOnly": true,
+  "note": "Style tokens are a reusable specification; the preserved source currently inlines these values."
+}

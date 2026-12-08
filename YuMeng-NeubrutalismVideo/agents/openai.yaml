@@ -1,0 +1,4 @@
+interface:
+  display_name: "YuMeng-NeubrutalismVideo"
+  short_description: "Neubrutalist product explainers and video templates"
+  default_prompt: "Use $yumeng-neubrutalism-video to turn the attached product material into a Neubrutalist explainer."
