@@ -1,0 +1,31 @@
+{
+  "id": "yumeng-experts",
+  "duration": 14,
+  "palette": "graphic-duos",
+  "title": { "zh": "多位专家，怎样教一个模型？", "en": "How do experts teach one model?" },
+  "kicker": { "zh": "01 / 多教师蒸馏", "en": "01 / MULTI-TEACHER DISTILLATION" },
+  "note": { "zh": "机制示意 · 依据 MiniMax-M4 技术报告图 2 简化绘制", "en": "Mechanism overview · simplified from Figure 2 of the MiniMax-M4 technical report" },
+  "nodes": [
+    { "id": "base", "label": { "zh": "共享底座", "en": "Shared base" }, "detail": { "zh": "提供共同起点", "en": "Common starting point" }, "kind": "base", "reveal": [0.3, 1.0] },
+    { "id": "expert-a", "label": { "zh": "领域专家 A", "en": "Expert A" }, "detail": { "zh": "领域能力", "en": "Domain skill" }, "kind": "expert", "reveal": [2.4, 3.0] },
+    { "id": "expert-b", "label": { "zh": "领域专家 B", "en": "Expert B" }, "detail": { "zh": "领域能力", "en": "Domain skill" }, "kind": "expert", "reveal": [3.05, 3.65] },
+    { "id": "expert-c", "label": { "zh": "领域专家 C", "en": "Expert C" }, "detail": { "zh": "领域能力", "en": "Domain skill" }, "kind": "expert", "reveal": [3.7, 4.3] },
+    { "id": "distill", "label": { "zh": "多教师蒸馏", "en": "Distillation" }, "detail": { "zh": "汇聚教学信号", "en": "Teacher signals meet" }, "kind": "focus", "reveal": [5.4, 6.1] },
+    { "id": "student", "label": { "zh": "学生模型", "en": "Student model" }, "detail": { "zh": "学习多领域能力", "en": "Learns across domains" }, "kind": "output", "reveal": [10.35, 11.05] }
+  ],
+  "edges": [
+    { "from": "base", "to": "expert-a", "draw": [1.7, 2.45] },
+    { "from": "base", "to": "expert-b", "draw": [2.35, 3.1] },
+    { "from": "base", "to": "expert-c", "draw": [3, 3.75] },
+    { "from": "expert-a", "to": "distill", "draw": [5.25, 6.4], "pulse": [7.0, 8.55] },
+    { "from": "expert-b", "to": "distill", "draw": [5.55, 6.7], "pulse": [7.25, 8.55] },
+    { "from": "expert-c", "to": "distill", "draw": [5.85, 7.0], "pulse": [7.5, 8.55] },
+    { "from": "distill", "to": "student", "draw": [9.55, 10.4] }
+  ],
+  "chapters": [
+    { "at": 0, "label": { "zh": "共享底座", "en": "Shared base" }, "caption": { "zh": "各领域专家从同一个底座出发。", "en": "The domain experts start from the same base." } },
+    { "at": 1.7, "label": { "zh": "专家分支", "en": "Expert branches" }, "caption": { "zh": "专家沿不同分支发展各自的领域能力。", "en": "Each branch develops its own domain expertise." } },
+    { "at": 5.25, "label": { "zh": "信号汇聚", "en": "Signal convergence" }, "caption": { "zh": "多位专家的教学信号汇入同一蒸馏过程。", "en": "Signals from the experts meet in one distillation process." } },
+    { "at": 9.55, "label": { "zh": "学生模型", "en": "Student model" }, "caption": { "zh": "学生模型通过蒸馏吸收来自不同领域的能力。", "en": "Through distillation, the student learns across domains." } }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "yumeng-technical-explainer",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "hyperframes preview dist/zh",
+    "check": "hyperframes lint dist/zh && hyperframes lint dist/en",
+    "render": "hyperframes render dist/zh --fps 30 --output dist/yumeng-zh.mp4",
+    "render:en": "hyperframes render dist/en --fps 30 --output dist/yumeng-en.mp4"
+  },
+  "dependencies": {
+    "@dagrejs/dagre": "3.1.4",
+    "@fontsource-variable/noto-sans-sc": "5.3.2",
+    "gsap": "3.15.0"
+  },
+  "devDependencies": {
+    "hyperframes": "0.10.26"
+  }
+}

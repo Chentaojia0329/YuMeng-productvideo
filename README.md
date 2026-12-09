@@ -8,6 +8,14 @@
 
 [中文](#中文) · [English](#english) · [YuMeng-NeubrutalismVideo](#yumeng-neubrutalismvideo)
 
+## 运行示例 / Runnable demo
+
+用同一份配置生成 14 秒中英文图解短片，展示专家分支和信号汇聚。Dagre 负责排版，HyperFrames 导出 MP4。示例也生成可断网打开的 HTML 和可编辑 SVG。
+
+Build a 14-second technical explainer in Chinese or English from one scene file. Dagre lays out the diagram, and HyperFrames renders MP4. The demo also builds an offline HTML preview and an editable SVG.
+
+[运行与改稿 / Run and customize](examples/technical-explainer/README.md)
+
 ## YuMeng-NeubrutalismVideo
 
 新野兽派产品短片与行业案例。附可编辑 Remotion 母版、配色与动效规范。  
